@@ -1,10 +1,10 @@
- Psicologia da Escolha: Guia da Economia Comportamental
-1. Contexto e Objetivos
+ # Psicologia da Escolha: Guia da Economia Comportamental
+##1. Contexto e Objetivos
 Este repositório contém um caderno temático focado em Economia Comportamental, uma vertente que une a psicologia e a economia para 
 entender como os seres humanos realmente tomam decisões, distanciando-se do conceito tradicional do Homo economicus perfeitamente 
 racional.
 
-Objetivo do Estudo
+### Objetivo do Estudo
 O principal objetivo deste projeto é demonstrar e analisar como as escolhas de consumo são profundamente influenciadas por:
 
 Fatores Internos: Vieses cognitivos, heurísticas (atalhos mentais) e o estado emocional do indivíduo.
@@ -17,21 +17,21 @@ Ao final, o estudo mapeia como essas decisões individuais geram impactos macroe
 Para alimentar a base de conhecimento deste projeto no NotebookLM, foram selecionadas de 3 a 5 fontes abertas de alta relevância
  técnica.
 
-FONTE VIDEO:
+ ## FONTE VIDEO:
 
 https://youtu.be/SBV7FYx_5L4?si=mkCa241lKTo4GOUh
 https://youtu.be/vMrU320t4d8?si=hPyMCqACrORwVwG4
 https://youtu.be/lzV6k-t1k0Y?si=4El0m4X-AY15o5rI
 
-FONTE TEXTO:
+## FONTE TEXTO:
 
 https://blog.unyleya.edu.br/economia/economia-comportamental
 
-3. Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
+## 3. Engenharia de Prompts e "Cicatrizes" (Troubleshooting)
 O mercado valoriza profissionais de dados e economia que sabem dialogar com a IA. Abaixo está o registro dos testes, erros e 
 refinações feitos durante as consultas no NotebookLM.
 
- Tentativa 1: Prompt Amplo (Abordagem Inicial)
+ *  Tentativa 1: Prompt Amplo (Abordagem Inicial)
 Prompt enviado: "Me fale sobre economia comportamental e consumo."
 
 Resultado obtido: Uma resposta genérica, digna de uma busca rápida no Wikipedia. Faltou profundidade macroeconômica e conexão com 
@@ -39,7 +39,7 @@ os documentos carregados.
 
 O que aprendi/Ajuste: A IA precisava de um papel (role) e de direcionamento para focar nas fontes específicas.
 
- Tentativa 2: Prompt Estruturado (Engenharia de Prompt)
+*  Tentativa 2: Prompt Estruturado (Engenharia de Prompt)
 Prompt enviado:
 
 "Atue como um Especialista em Economia Comportamental. Com base estritamente nas fontes carregadas, explique a diferença entre 
@@ -53,7 +53,7 @@ Resultado obtido: Uma resposta rica, correlacionando o Viés do Presente e o Efe
 Desafio:foi solicitado, via prompts  um mapa mental dos principais temas, mas não obtive a resposta desejada, pois ja existe um comando predefinido para a tarefa.
 Solução: foi necessário localizar o comando especifico no canto superior da telado do NotebookLM e  executa-lo diretamente por lá.
 
- 4. Miniguia de Estudo (Entrega Final)
+## 4. Miniguia de Estudo (Entrega Final)
  Resumos Estruturados
 Fatores Internos vs. Externos
 Internos (Psicológicos): Aversão à perda (a dor de perder R$ 100 é maior que o prazer de ganhar R$ 100) e o viés do presente 
